@@ -1,0 +1,29 @@
+[
+  {
+    "title":"الطباعة",
+    "q":"كيف نطبع كلمة مرحبا في بايثون؟",
+    "choices":["print('مرحبا')","echo('مرحبا')","printf('مرحبا')","console.log('مرحبا')"],
+    "correct":0,
+    "explain":"في بايثون نستعمل الدالة print للطباعة على الشاشة.",
+    "try":"print('مرحبا')",
+    "term_check":{"type":"contains","value":"print("}
+  },
+  {
+    "title":"الحساب",
+    "q":"ما هي نتيجة: print(2 + 3 * 2) ؟",
+    "choices":["10","8","12","7"],
+    "correct":1,
+    "explain":"الأولوية للضرب قبل الجمع: 3×2=6 ثم 2+6=8.",
+    "try":"print(2 + 3 * 2)",
+    "term_check":{"type":"contains","value":"3 * 2"}
+  },
+  {
+    "title":"المتغيرات",
+    "q":"كيف نعرّف متغير x قيمته 5؟",
+    "choices":["int x = 5","x := 5","x = 5","let x = 5"],
+    "correct":2,
+    "explain":"في بايثون، الإسناد يكون مباشرة: x = 5",
+    "try":"x = 5\nprint(x)",
+    "term_check":{"type":"contains","value":"x = 5"}
+  }
+]
